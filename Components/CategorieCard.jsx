@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router'
 
 export const CategorieCard = ({id, name, thumbnail}) => {
-const handleImageError = (e) => (e).target.src='placeholder.jpeg'
+const handleImageError = (e) => (e).target.src='placeholder'
     return (
     <Link to={`/products/${id}`}>
     <div>
